@@ -1,0 +1,3 @@
+安装cuda：
+
+nvidia版本过低时，运行cuda会报错：cudaErrorInsufficientDriver
